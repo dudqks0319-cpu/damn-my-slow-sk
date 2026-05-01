@@ -1,0 +1,67 @@
+{
+  "name": "damn-my-slow-sk",
+  "version": "0.1.0",
+  "description": "SK브로드밴드 인터넷 SLA 속도 미달 시 측정과 보상 신청을 자동화하는 CLI 도구",
+  "keywords": [
+    "sk",
+    "skbroadband",
+    "bworld",
+    "sla",
+    "internet",
+    "speed",
+    "automation",
+    "cli"
+  ],
+  "homepage": "https://github.com/dudqks0319-cpu/damn-my-slow-sk",
+  "bugs": {
+    "url": "https://github.com/dudqks0319-cpu/damn-my-slow-sk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dudqks0319-cpu/damn-my-slow-sk.git"
+  },
+  "license": "MIT",
+  "bin": {
+    "damn-my-slow-sk": "bin/damn-my-slow-sk"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "bin",
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^12.0.0",
+    "inquirer": "^8.2.6",
+    "js-yaml": "^4.1.0",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "@action-validator/cli": "^0.6.0",
+    "@types/inquirer": "^8.2.10",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.58.1",
+    "@typescript-eslint/parser": "^8.58.1",
+    "eslint": "^10.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0",
+    "vitest": "^4.1.3"
+  }
+}
