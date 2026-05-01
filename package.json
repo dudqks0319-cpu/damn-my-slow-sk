@@ -1,6 +1,6 @@
 {
   "name": "damn-my-slow-sk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "SK브로드밴드 인터넷 SLA 속도 미달 시 측정과 보상 신청을 자동화하는 CLI 도구",
   "keywords": [
     "sk",
